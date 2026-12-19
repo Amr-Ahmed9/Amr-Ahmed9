@@ -14,7 +14,8 @@
 
 ###
 
-<p align="left">📊 Performance Specialist with experience in fintech analytics<br>🎓 Information Systems graduate from Misr University for Science and Technology<br>💡 Interested in:<br>- Data Analytics<br>- Data Science<br>- Machine Learning<br>- Business Intelligence<br>- Performance Management<br>- SQL & Python<br>- Power BI & Tableau</p>
+<p align="left">📊 Performance Specialist with experience in fintech analytics<br>🎓Computer Science graduate from Arab open University 
+  <br>💡 Interested in:<br>- Data Analytics<br>- Data Science<br>- Machine Learning<br>- Business Intelligence<br>- Performance Management<br>- SQL & Python<br>- Power BI & Tableau</p>
 
 ###
 
